@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.o
+*.bin
+*.i32
+*.i64
+*.cols
+*.tmp

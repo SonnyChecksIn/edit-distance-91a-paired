@@ -1,0 +1,2 @@
+64 histories, 1536 coefficient endpoints, complement and changed multiplier checks passed. Arithmetic only.
+independent rational cap checks passed on synthetic arrays, including zeros
